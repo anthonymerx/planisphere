@@ -1,5 +1,6 @@
 {
   "name": "planisphere",
+  "private": true,
   "version": "0.3.0",
   "description": "Print a star wheel for historical epochs and inspect its catalogue data, stellar space motion, precession, and physical horizon windows.",
   "type": "module",
