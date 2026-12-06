@@ -7,6 +7,8 @@ for (const width of [1440, 375]) {
     page,
     context,
   }) => {
+    // This workflow redraws the sky repeatedly, then audits the entire operated page.
+    test.slow();
     await page.setViewportSize({ width, height: 1000 });
     await load(page);
     await context.setOffline(true);
