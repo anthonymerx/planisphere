@@ -5,7 +5,7 @@ This started as a personal project, but issues and pull requests are welcome.
 ## Setup
 
 ```sh
-git clone https://github.com/antonsoo/planisphere.git
+git clone https://github.com/anthonymerx/planisphere.git
 cd planisphere
 npm ci
 ```
@@ -18,7 +18,7 @@ npm ci
 - `npm run typecheck` — `tsc --noEmit`.
 - `npm run build` — typechecks then builds the static site to `dist/`.
 - `npx playwright install chromium firefox`, then `npm run test:browser` — production workflows in both browsers.
-- `PLANISPHERE_BASE_URL=https://antonsoo.github.io/planisphere/ npm run test:browser` — the same workflows against the live site.
+- `PLANISPHERE_BASE_URL=https://anthonymerx.github.io/planisphere/ npm run test:browser` — the same workflows against the live site.
 - `npm run verify:hosted` — compare every local `dist/` file with its hosted SHA-256 and require the production CSP.
 
 PRs should keep `npm run lint`, `npm run typecheck`, and `npm run test` green.

@@ -4,7 +4,7 @@
 Compare stellar epochs from 3000 BCE to 3000 CE, then cut out the instrument.
 
 [![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-informational.svg)](LICENSE)
-[![Live demo](https://img.shields.io/badge/Live%20demo-antonsoo.github.io%2Fplanisphere-8a6a2f)](https://antonsoo.github.io/planisphere/)
+[![Live demo](https://img.shields.io/badge/Live%20demo-anthonymerx.github.io%2Fplanisphere-8a6a2f)](https://anthonymerx.github.io/planisphere/)
 
 A planisphere is a rotating star chart: dial in a date and time and a window
 shows the stars above your horizon. Its disc depends on latitude and stellar
@@ -13,8 +13,8 @@ you trace a star from its catalogue record through motion and precession to
 the printed point. The historical view is a model with explicit limits,
 including an independent Gregorian date scale; it is not a reconstruction
 of ancient observing conditions. It pairs with
-[`horologium`](https://antonsoo.github.io/horologium/) (ancient calendars)
-and [`gnomon`](https://antonsoo.github.io/gnomon/) (sundials).
+[`horologium`](https://anthonymerx.github.io/horologium/) (ancient calendars)
+and [`gnomon`](https://anthonymerx.github.io/gnomon/) (sundials).
 
 **Southern chart correction:** the earlier south-pole
 projection reflected constellation shapes and compass directions. The wheel,
@@ -64,12 +64,12 @@ Details, limits and the figure:
 ## Quickstart
 
 ```sh
-git clone https://github.com/antonsoo/planisphere.git
+git clone https://github.com/anthonymerx/planisphere.git
 cd planisphere && npm ci
 npm run dev
 ```
 
-Or just use the [live demo](https://antonsoo.github.io/planisphere/) — it's
+Or just use the [live demo](https://anthonymerx.github.io/planisphere/) — it's
 a static site, nothing to install.
 
 ## Features
@@ -273,7 +273,7 @@ npm run test:browser  # production build, Chromium and Firefox
   points; hub/window states, first-use offline search, escaped labels, invalid
   drafts, magnitude recovery and keyboard focus are exercised.
 - The same suite can target the deployed site:
-  `PLANISPHERE_BASE_URL=https://antonsoo.github.io/planisphere/ npm run test:browser`.
+  `PLANISPHERE_BASE_URL=https://anthonymerx.github.io/planisphere/ npm run test:browser`.
 
 The [2026-10-10 source verification](docs/verification-2026-10-10.md) covers
 the current finder/motion work, including a fresh independent comparison and
@@ -286,7 +286,7 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## License
 
-New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`b07f3f9`](https://github.com/antonsoo/planisphere/tree/b07f3f9) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
+New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`b07f3f9`](https://github.com/anthonymerx/planisphere/tree/b07f3f9) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
 PolyForm Noncommercial, see [`LICENSE`](LICENSE). Star data is CC BY-SA 4.0 (see Data licenses,
 above) — the code and the self-authored constellation lines are PolyForm Noncommercial, the
@@ -294,4 +294,4 @@ vendored star catalogue derivative keeps its original license.
 
 ---
 
-<sub>Part of [Officina](https://antonsoo.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/antonsoo).</sub>
+<sub>Part of [Officina](https://anthonymerx.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/anthonymerx).</sub>

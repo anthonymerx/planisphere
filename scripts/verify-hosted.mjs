@@ -3,7 +3,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 
 const directory = resolve(process.argv[2] ?? 'dist');
-const base = new URL(process.argv[3] ?? 'https://antonsoo.github.io/planisphere/');
+const base = new URL(process.argv[3] ?? 'https://anthonymerx.github.io/planisphere/');
 if (
   base.protocol !== 'https:' ||
   base.username ||
