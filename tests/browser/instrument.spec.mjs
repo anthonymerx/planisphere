@@ -502,11 +502,11 @@ test('after loading, theme, epoch, hemisphere and downloads work offline', async
   await expect(page.locator('#theme-night')).toHaveAttribute('aria-pressed', 'true');
 });
 
-test('printed scale and compass lettering stays on the retained physical pieces', async ({
-  page,
-}, testInfo) => {
-  await load(page);
-  for (const lat of [0, 0.1, -0.1, 32.5, -33.9, 89, -89]) {
+for (const lat of [0, 0.1, -0.1, 32.5, -33.9, 89, -89]) {
+  test(`printed scale and compass lettering stays on the physical pieces at latitude ${lat}`, async ({
+    page,
+  }, testInfo) => {
+    await load(page);
     await range(page, '#lat', lat);
     const disc = await download(page, 'disc', testInfo);
     const holder = await download(page, 'holder', testInfo);
@@ -549,9 +549,9 @@ test('printed scale and compass lettering stays on the retained physical pieces'
       },
       { disc, holder },
     );
-    expect(violations, `latitude ${lat}`).toEqual([]);
-  }
-});
+    expect(violations).toEqual([]);
+  });
+}
 
 for (const width of [1440, 375, 320])
   for (const theme of ['Ink & paper', 'Night sky']) {
